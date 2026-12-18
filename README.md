@@ -16,6 +16,10 @@ I developed this project to gain practical experience in virtualization, Windows
 - **Windows Server 2019:** File server
 - **Cloud Identity:** Microsoft Entra ID
 
+## Infrastructure Diagram
+
+[View CueBond Lab Infrastructure Diagram](diagrams/CueBond-Lab-Structure.md)
+
 ---
 
 ## 2. Project Objectives
@@ -384,7 +388,7 @@ Contains PowerShell scripts for:
 
 Contains sample CSV files used for PowerShell automation.
 
-### screenshots/01-infrastructure
+### Infrastructure
 
 Contains screenshots documenting:
 
