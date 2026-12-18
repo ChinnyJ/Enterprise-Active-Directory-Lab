@@ -1,0 +1,9 @@
+FirstName,LastName,DisplayName,SamAccountName,UserPrincipalName,Email,Department,Title,Office,City,State,Country,Manager,Enabled
+John,Smith,John Smith,john.smith,john.smith@cuebond.local,john.smith@cuebond.local,IT,System Administrator,Ottawa,Ottawa,ON,Canada,chinny.smith,TRUE
+Alice,Wonderland,Alice Wonderland,alice.wonderland,alice.wonderland@cuebond.local,alice.wonderland@cuebond.local,HR,HR Help Desk,Toronto,Toronto,ON,Canada,micheal.brown,TRUE
+David,Williams,David Williams,david.williams,david.williams@cuebond.local,david.williams@cuebond.local,Finance,Financial Analyst,Montreal,Montreal,QC,Canada,jennifer.wilson,TRUE
+Emily,Davis,Emily Davis,emily.davis,emily.davis@cuebond.local,emily.davis@cuebond.local,IT,Support Technician,Calgary,Calgary,AB,Canada,robert.jones,TRUE
+Michael,Brown,Michael Brown,michael.brown,michael.brown@cuebond.local,michael.brown@cuebond.local,IT,IT Director,Ottawa,Ottawa,ON,Canada,chinny.smith,TRUE
+Emma,Wilson,Emma Wilson,emma.wilson,emma.wilson@cuebond.local,emma.wilson@cuebond.local,HR,HR Help Desk,Toronto,Toronto,ON,Canada,michael.brown,TRUE
+Robert,Jones,Robert Jones,robert.jones,robert.jones@cuebond.local,robert.jones@cuebond.local,Finance,Financial Analyst,Calgary,Calgary,AB,Canada,jennifer.wilson,TRUE
+Kate,Bonny,Kate Bonny,kate.bonny,kate.bonny@cuebond.local,kate.bonny@cuebond.local,HR,HR Help Desk,Sherbrooke,Sherbrooke,QC,Canada,michael.brown,TRUE
